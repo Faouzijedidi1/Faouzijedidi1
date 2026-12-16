@@ -22,10 +22,3 @@ Senior Software Engineer · Former CTO · Open-source contributor
 
 ---
 
-### A little about me
-
-I like the part where an idea becomes something people actually use. Over 5+ years, I've built products, led engineering teams, and stayed responsible for what happens after deployment.
-
-These days, my focus is **applied AI**: connecting models to useful context, real APIs, and workflows that help people get things done. My background in trading infrastructure brings plenty of practice with unreliable APIs, unexpected edge cases, and software that needs to keep running.
-
-**From “it works locally” to “people depend on it.” That's my kind of work.**
